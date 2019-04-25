@@ -2,7 +2,8 @@
 
 [Technologies Used](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Technologies)
 
-  **System Requirements**
+[System Requirements](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/System-Requirements)
+
 
   **Technology Used and Why**
 
