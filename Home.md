@@ -5,8 +5,6 @@
 [System Requirements](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/System-Requirements)
 
 
-  **Technology Used and Why**
-
   **Architecture of the Solution**
 
   **Design Methodology**
