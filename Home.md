@@ -1,6 +1,6 @@
 [Introduction](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Introduction)  
 
-[Technologies Used](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Technology-Used-in-this-Project)
+[Technologies Used](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Technologies)
 
   **System Requirements**
 
