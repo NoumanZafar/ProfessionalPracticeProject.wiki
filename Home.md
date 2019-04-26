@@ -4,8 +4,8 @@
 
 [System Requirements](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/System-Requirements)
 
+[Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Architecture)
 
-  **Architecture of the Solution**
 
   **Design Methodology**
 
