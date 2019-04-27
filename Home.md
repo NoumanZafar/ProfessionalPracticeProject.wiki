@@ -8,8 +8,8 @@
 
 [Features](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Features)
 
+[Limitations](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Limitations)
 
-  **Limitations and Known Bugs**
 
   **Testing Plans**
 
