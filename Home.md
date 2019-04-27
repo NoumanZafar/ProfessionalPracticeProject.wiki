@@ -7,8 +7,6 @@
 [Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Architecture)
 
 
-  **Design Methodology**
-
   **Features of the Implementation**
 
   **Limitations and Known Bugs**
