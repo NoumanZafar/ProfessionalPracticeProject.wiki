@@ -1,9 +1,16 @@
 ###  This project has a full stack architecture incorporating Database, Server and Browser where we expose an endpoint using Spring Boot and consume this using Angular 7 to display the data. 
 
 
+
+
+***
+
+
 ![](https://github.com/NoumanZafar/ProfessionalPracticeProject/blob/master/posters_and_trailers/architecture.png)
 
 
+
+***
 
 ## The Backend Architecture consists of: 
 
