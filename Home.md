@@ -6,8 +6,8 @@
 
 [Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Architecture)
 
+[Features](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Features)
 
-  **Features of the Implementation**
 
   **Limitations and Known Bugs**
 
