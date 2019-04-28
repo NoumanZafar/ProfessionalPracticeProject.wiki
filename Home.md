@@ -10,8 +10,9 @@
 
 [Limitations](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Limitations)
 
+[Testing Plans](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Testing-Plans)
 
-  **Testing Plans**
+
 
 [Recommendations For Future Development](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Recommendations-for-future-development)
 
