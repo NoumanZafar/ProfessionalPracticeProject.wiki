@@ -7,7 +7,7 @@ The system will produce a web page as an output.
 ***
 
 
-![](https://github.com/NoumanZafar/ProfessionalPracticeProject/blob/master/posters_and_trailers/architecture.png)
+![](https://github.com/NoumanZafar/ProfessionalPracticeProject/blob/master/Screenshots/architecture.png)
 
 
 
