@@ -8,6 +8,8 @@
 
 [Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Architecture)
 
+[Database Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Database-Architecture)
+
 [Features and Limitations](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Features)
 
 
