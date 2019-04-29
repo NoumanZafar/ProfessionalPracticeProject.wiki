@@ -9,3 +9,8 @@ These are the following tables are used in the database.
 * Genre
 * Movie_Genre
 * Movie_Actor
+
+## Relationships
+Relationships are shown in the entity relationship diagram below.
+
+![](https://github.com/NoumanZafar/ProfessionalPracticeProject/blob/master/Screenshots/entityRelationshipDiagram.PNG)
