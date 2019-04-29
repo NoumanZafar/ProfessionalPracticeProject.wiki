@@ -8,9 +8,8 @@
 
 [Architecture](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Architecture)
 
-[Features](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Features)
+[Features and Limitations](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Features)
 
-[Limitations](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Limitations)
 
 [Testing Plans](https://github.com/NoumanZafar/ProfessionalPracticeProject/wiki/Testing-Plans)
 
